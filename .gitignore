@@ -1,0 +1,66 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor and IDE state
+.idea/
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+*.swo
+*~
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# Dependencies and language caches
+node_modules/
+vendor/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.gradle/
+
+# Build, test, and coverage output
+build/
+dist/
+target/
+out/
+coverage/
+.coverage
+.nyc_output/
+
+# Local package and tool caches
+.npm/
+.pnpm-store/
+.yarn/cache/
+.turbo/
+.next/
+.parcel-cache/
